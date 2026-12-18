@@ -50,11 +50,13 @@ Le rapport PDF complet est disponible dans ce dépôt :
 - Visualisation et communication des résultats.
 - ## Aperçu du tableau de bord
 
+## Aperçu du tableau de bord
+
 ### 1. Synthèse générale
-![Synthèse générale](Capture d'écran 2026-12-18 112357.png)
+![Synthèse générale](synthese-generale.png)
 
 ### 2. Suivi du personnel
-![Suivi du personnel](Capture d'écran 2026-12-18 112456.png)
+![Suivi du personnel](suivi-personnel.png)
 
 ### 3. Suivi des procédures
-![Suivi des procédures](Capture d'écran 2026-12-18 112555.png)
+![Suivi des procédures](suivi-procedures.png)
