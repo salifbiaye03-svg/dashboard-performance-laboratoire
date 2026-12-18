@@ -48,3 +48,13 @@ Le rapport PDF complet est disponible dans ce dépôt :
 - Création de mesures et indicateurs DAX.
 - Conception de tableaux de bord interactifs.
 - Visualisation et communication des résultats.
+- ## Aperçu du tableau de bord
+
+### 1. Synthèse générale
+![Synthèse générale](Capture d'écran 2026-12-18 112357.png)
+
+### 2. Suivi du personnel
+![Suivi du personnel](Capture d'écran 2026-12-18 112456.png)
+
+### 3. Suivi des procédures
+![Suivi des procédures](Capture d'écran 2026-12-18 112555.png)
